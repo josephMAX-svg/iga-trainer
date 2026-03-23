@@ -1,0 +1,8 @@
+node_modules/
+dist/
+sqlite.db
+uploads/acne/grade_*/
+!uploads/acne/grade_*/.gitkeep
+*.tar
+*.zip
+.env
